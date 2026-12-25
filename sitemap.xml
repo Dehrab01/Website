@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dehrab01.com/</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/cut-coach.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/cut-flex.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/cut-suit.webp</image:loc></image:image>
@@ -13,13 +16,49 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-medals.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://dehrab01.com/ar.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/cut-coach.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-goal.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-basics.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://dehrab01.com/achievements.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/achievements.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-achievements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/achievements.html"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/graduation.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dehrab01.com/ar-achievements.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/achievements.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-achievements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/achievements.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/graduation.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/projects.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/projects.html"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/cut-suit.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-personal.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-basics.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dehrab01.com/ar-projects.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/projects.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/cut-suit.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-personal.webp</image:loc></image:image>
@@ -28,6 +67,9 @@
   <url>
     <loc>https://dehrab01.com/coaching.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/coaching.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-coaching.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/coaching.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/cut-flex.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/skill-handstand.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/skill-flag.webp</image:loc></image:image>
@@ -39,13 +81,63 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-marathon.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://dehrab01.com/ar-coaching.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/coaching.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-coaching.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/coaching.html"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/cut-flex.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/skill-handstand.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/skill-flag.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/skill-backlever.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/skill-lsit.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-scuba.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-climbing.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-marathon.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-medals.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://dehrab01.com/articles.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/articles.html"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dehrab01.com/ar-articles.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/articles.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/gallery.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/gallery.html"/>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-goal.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-basics.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-personal.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-flexibility.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-smoke.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-abs.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-results.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-blur.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/poster-lvlup.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/coach-back.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dehrab01.com/ar-gallery.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/gallery.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-goal.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-basics.webp</image:loc></image:image>
