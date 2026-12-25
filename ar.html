@@ -590,7 +590,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
   var D = window.DATA || {};
   var root = document.documentElement;
   var $ = function (s, c) { return (c || document).querySelector(s); };
-  var $ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   var gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
@@ -623,7 +623,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     frame.innerHTML = D.skills.map(function (s) {
       return '<img src="' + IMG + s.img + '.webp" alt="علي دهراب يستعرض مهارة ' + esc(s.name) + '" loading="lazy">';
     }).join("");
-    var btns = $(".skill", list), imgs = $("img", frame);
+    var btns = $$(".skill", list), imgs = $$("img", frame);
     function set(i) {
       btns.forEach(function (b, k) { b.classList.toggle("is-active", k === i); b.setAttribute("aria-selected", k === i); });
       imgs.forEach(function (im, k) { im.classList.toggle("is-active", k === i); });
@@ -641,7 +641,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     el.innerHTML = cats.map(function (c) {
       return '<button class="chip" role="tab" data-cat="' + c.id + '">' + esc(c.label) + "<sup>" + counts[c.id] + "</sup></button>";
     }).join("");
-    var all = $(".chip", el);
+    var all = $$(".chip", el);
     function pick(id) {
       all.forEach(function (b) { var on = b.dataset.cat === id; b.classList.toggle("is-active", on); b.setAttribute("aria-selected", on); });
       onPick(id);
@@ -664,7 +664,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
         '<span class="row__plus" aria-hidden="true"></span></button>' +
         '<div class="row__body"><div><p class="mono">' + esc(labels[w.cat]) + " · " + esc(w.where) + "</p><p>" + esc(w.text) + "</p></div></div></div>";
     }).join("");
-    var all = $(".row", rows);
+    var all = $$(".row", rows);
     all.forEach(function (r) {
       var head = $(".row__head", r);
       head.addEventListener("click", function () {
@@ -699,7 +699,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     list.innerHTML = D.certs.map(function (c) {
       return '<div class="cert" data-cat="' + c[3] + '"><b>' + esc(c[0]) + "</b><span><i>" + esc(c[1]) + "</i>" + (c[2] ? " · " + esc(c[2]) : "") + "</span></div>";
     }).join("");
-    var all = $(".cert", list);
+    var all = $$(".cert", list);
     var counts = { all: D.certs.length };
     D.certs.forEach(function (c) { counts[c[3]] = (counts[c[3]] || 0) + 1; });
     var cats = D.certCats.concat([{ id: "all", label: "الكل" }]);
@@ -766,7 +766,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
   function openLightbox(set, i) {
     lbSet = set; lbI = i; lbLast = document.activeElement; showLb();
     lb.hidden = false; requestAnimationFrame(function () { lb.classList.add("is-open"); });
-    $(".lightbox__nav", lb).forEach(function (b) { b.style.display = set.length > 1 ? "" : "none"; });
+    $$(".lightbox__nav", lb).forEach(function (b) { b.style.display = set.length > 1 ? "" : "none"; });
     if (lenis) lenis.stop();
     $(".lightbox__close", lb).focus();
   }
@@ -792,7 +792,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     });
   }
   function bindZoom() {
-    var shots = $("[data-zoom]");
+    var shots = $$("[data-zoom]");
     var set = shots.map(function (s) { return { src: IMG + s.dataset.zoom + ".webp", cap: $("span", s).textContent }; });
     shots.forEach(function (s, i) { s.addEventListener("click", function () { openLightbox(set, i); }); });
   }
@@ -804,7 +804,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove("is-on"); }, 2200);
   }
   function bindCopy() {
-    $("[data-copy]").forEach(function (b) {
+    $$("[data-copy]").forEach(function (b) {
       b.addEventListener("click", function () {
         var code = b.dataset.copy;
         var done = function () { toast("تم نسخ الكود " + code); };
@@ -851,7 +851,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     }
     burger.addEventListener("click", function () { setMenu(!menu.classList.contains("is-open")); });
 
-    $('a[href^="#"]').forEach(function (a) {
+    $$('a[href^="#"]').forEach(function (a) {
       a.addEventListener("click", function (e) {
         var id = a.getAttribute("href"); var t = id.length > 1 ? $(id) : null; if (!t) return;
         e.preventDefault(); setMenu(false);
@@ -862,7 +862,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
 
     // active link
     if ("IntersectionObserver" in window) {
-      var links = $(".nav__links a, .rail a");
+      var links = $$(".nav__links a, .rail a");
       var io = new IntersectionObserver(function (es) {
         es.forEach(function (en) {
           if (!en.isIntersecting) return;
@@ -875,7 +875,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
 
   /* ---------------- Animation ---------------- */
   function splitLines() {
-    $(".split").forEach(function (h) {
+    $$(".split").forEach(function (h) {
       h.innerHTML = h.innerHTML.split(/<br\s*\/?>/i).map(function (l) {
         return '<span class="line"><span class="line__in">' + l.trim() + "</span></span>";
       }).join("");
@@ -902,7 +902,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
       c.classList.toggle("is-link", !l && !!a);
       if (l) label.textContent = l.dataset.cursor;
     });
-    $("[data-magnetic]").forEach(function (el) {
+    $$("[data-magnetic]").forEach(function (el) {
       el.addEventListener("mousemove", function (e) {
         var r = el.getBoundingClientRect();
         gsap.to(el, { x: (e.clientX - r.left - r.width / 2) * 0.25, y: (e.clientY - r.top - r.height / 2) * 0.35, duration: 0.4, ease: "power3" });
@@ -913,7 +913,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
 
   function initRotator(id, interval) {
     var r = $(id); if (!r) return;
-    var items = $("span", r); if (items.length < 2) return;
+    var items = $$("span", r); if (items.length < 2) return;
     var inner = document.createElement("div");
     items.forEach(function (s) { inner.appendChild(s); });
     inner.appendChild(items[0].cloneNode(true)); r.appendChild(inner);
@@ -978,8 +978,8 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     gsap.to("#progressBar", { scaleX: 1, ease: "none", scrollTrigger: { trigger: document.body, start: "top top", end: "bottom bottom", scrub: 0.3 } });
 
     // headline lines
-    $(".split").forEach(function (h) {
-      gsap.to($(".line__in", h), { y: 0, yPercent: 0, duration: 1.1, ease: "power4.out", stagger: 0.12, scrollTrigger: { trigger: h, start: "top 86%", once: true } });
+    $$(".split").forEach(function (h) {
+      gsap.to($$(".line__in", h), { y: 0, yPercent: 0, duration: 1.1, ease: "power4.out", stagger: 0.12, scrollTrigger: { trigger: h, start: "top 86%", once: true } });
     });
 
     // generic reveals
@@ -999,7 +999,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     });
 
     // counters
-    $("[data-count]").forEach(function (el) {
+    $$("[data-count]").forEach(function (el) {
       var end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), suf = el.dataset.suffix || "", o = { v: 0 };
       ScrollTrigger.create({ trigger: el, start: "top 92%", once: true, onEnter: function () {
         gsap.to(o, { v: end, duration: 1.8, ease: "power3.out", onUpdate: function () { el.textContent = o.v.toFixed(dec) + suf; } });
@@ -1007,7 +1007,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
     });
 
     // parallax photos
-    $("[data-parallax]").forEach(function (el) {
+    $$("[data-parallax]").forEach(function (el) {
       gsap.fromTo(el, { yPercent: -parseFloat(el.dataset.parallax) }, { yPercent: parseFloat(el.dataset.parallax), ease: "none", scrollTrigger: { trigger: el, start: "top bottom", end: "bottom top", scrub: true } });
     });
 
@@ -1051,7 +1051,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
         node.replaceChild(frag, ch);
       });
     })(el);
-    gsap.fromTo($(".w", el), { opacity: 0.13 }, { opacity: 1, ease: "none", stagger: 0.1, scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 50%", scrub: 0.4 } });
+    gsap.fromTo($$(".w", el), { opacity: 0.13 }, { opacity: 1, ease: "none", stagger: 0.1, scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 50%", scrub: 0.4 } });
   }
 
   function initContactWord() {
@@ -1097,6 +1097,7 @@ html[lang=ar] .chapter__img img,html[lang=ar] .ph img{object-position:center}
 })();
 
 </script>
+<script>setTimeout(function(){var l=document.getElementById("loader");if(l&&getComputedStyle(l).display!=="none"){l.style.display="none";document.documentElement.classList.remove("anim");}},7000);</script>
 <!-- Cloudflare Web Analytics: public measurement only on the official hostname -->
 <script type="module">if(location.hostname==="dehrab01.com"||location.hostname==="www.dehrab01.com"){const beacon=document.createElement("script");beacon.type="module";beacon.src="https://static.cloudflareinsights.com/beacon.min.js";beacon.setAttribute("data-cf-beacon",JSON.stringify({token:"9428ca491cf9420881c3c62de20f0c63"}));document.body.appendChild(beacon);}</script>
 <!-- End Cloudflare Web Analytics -->
