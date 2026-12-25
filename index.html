@@ -24,41 +24,67 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "name": "Ali Dehrab | علي دهراب – Official Portfolio",
-  "url": "https://dehrab01.com/",
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "https://dehrab01.com/#ali-dehrab",
-    "name": "Ali Dehrab",
-    "alternateName": [
-      "علي دهراب",
-      "Ali Ahmed Dehrab",
-      "Coach Dehrab",
-      "Dehrab01"
-    ],
-    "url": "https://dehrab01.com/",
-    "image": "https://dehrab01.com/assets/img/og.jpg",
-    "description": "Kuwait-based marketing professional and calisthenics coach. علي دهراب، مختص بالتسويق ومدرب كاليستنكس في الكويت.",
-    "jobTitle": [
-      "Marketing Officer",
-      "Calisthenics Coach"
-    ],
-    "sameAs": [
-      "https://www.instagram.com/dehrab01/",
-      "https://www.linkedin.com/in/ali-ahmed-dehrab-3349a7360",
-      "https://linktr.ee/Dehrab01"
-    ],
-    "subjectOf": {
-      "@type": "Article",
-      "headline": "علي دهراب: كيف حررني سباقي مع نفسي؟",
-      "url": "https://dolphinuz.com/article/ali-dhrab",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dehrab01.com/#website",
+      "url": "https://dehrab01.com/",
+      "name": "Ali Dehrab",
+      "alternateName": [
+        "Coach Dehrab",
+        "علي دهراب",
+        "Dehrab01"
+      ],
       "publisher": {
-        "@type": "Organization",
-        "name": "Dolphinuz"
+        "@id": "https://dehrab01.com/#ali-dehrab"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "name": "Ali Dehrab | علي دهراب – Official Portfolio",
+      "url": "https://dehrab01.com/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://dehrab01.com/#ali-dehrab",
+        "name": "Ali Dehrab",
+        "alternateName": [
+          "علي دهراب",
+          "Ali Ahmed Dehrab",
+          "Coach Dehrab",
+          "Dehrab01"
+        ],
+        "url": "https://dehrab01.com/",
+        "image": [
+          "https://dehrab01.com/assets/img/cut-coach.webp",
+          "https://dehrab01.com/assets/img/cut-suit.webp",
+          "https://dehrab01.com/assets/img/og.jpg"
+        ],
+        "description": "Kuwait-based marketing professional and calisthenics coach. علي دهراب، مختص بالتسويق ومدرب كاليستنكس في الكويت.",
+        "jobTitle": [
+          "Marketing Officer",
+          "Calisthenics Coach"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/dehrab01/",
+          "https://www.linkedin.com/in/ali-ahmed-dehrab-3349a7360",
+          "https://linktr.ee/Dehrab01"
+        ],
+        "subjectOf": {
+          "@type": "Article",
+          "headline": "علي دهراب: كيف حررني سباقي مع نفسي؟",
+          "url": "https://dolphinuz.com/article/ali-dhrab",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Dolphinuz"
+          }
+        }
+      },
+      "@id": "https://dehrab01.com/#profile",
+      "isPartOf": {
+        "@id": "https://dehrab01.com/#website"
       }
     }
-  }
+  ]
 }
 </script>
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("anim")</script>
