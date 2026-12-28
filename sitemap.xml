@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dehrab01.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/"/>
@@ -14,10 +14,11 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-marathon.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-medals.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/ar.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/"/>
@@ -25,6 +26,7 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-discipline.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-goal.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-basics.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/achievements.html</loc>
@@ -99,23 +101,32 @@
   </url>
   <url>
     <loc>https://dehrab01.com/articles.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/articles.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-articles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/articles.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-carl-jung-essay.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-kitabh-writing.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-nathre-profile.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/ar-articles.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/articles.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-articles.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/articles.html"/>
     <image:image><image:loc>https://dehrab01.com/assets/img/bg-kajukenbo.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-carl-jung-essay.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-kitabh-writing.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-nathre-profile.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-nathre-announcement.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/gallery.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/gallery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-gallery.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/gallery.html"/>
@@ -131,10 +142,14 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-blur.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-lvlup.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/coach-back.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-coach-brand.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-sports-product-design.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-training-consistency.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/ar-gallery.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dehrab01.com/gallery.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://dehrab01.com/ar-gallery.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dehrab01.com/gallery.html"/>
@@ -150,6 +165,10 @@
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-blur.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/poster-lvlup.webp</image:loc></image:image>
     <image:image><image:loc>https://dehrab01.com/assets/img/coach-back.webp</image:loc></image:image>
+      <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-coach-brand.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-sports-product-design.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-training-consistency.webp</image:loc></image:image>
+    <image:image><image:loc>https://dehrab01.com/assets/img/ali-dehrab-reading.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dehrab01.com/project-kajukenbo-book.html</loc>
