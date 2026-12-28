@@ -36,3 +36,6 @@ html[lang=ar] .world-page{font-size:15px;line-height:1.95}html[lang=ar] .world-p
 @media(max-width:760px){.w-hero,.w-feature{grid-template-columns:1fr}.w-grid{grid-template-columns:1fr}.w-hero .w-photo img{max-height:440px}.w-navinner{min-height:68px}.world-page .w-wrap{width:calc(100% - 32px)}.w-card .w-photo img{height:auto;max-height:420px}.w-menu nav{inset-inline-end:16px}.w-related{grid-template-columns:1fr 1fr}}
 @media(max-width:360px){.w-related{grid-template-columns:1fr}.w-lang,.w-menu summary{padding:6px 7px;font-size:11px}.w-navinner{gap:7px}.w-logo{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.world-page *{scroll-behavior:auto!important}}
+
+
+.w-case-hero{align-items:stretch}.w-case-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:220px;border:1px solid var(--w-stroke);background:radial-gradient(ellipse at center,rgba(227,18,45,.18),#111113 65%)}.w-case-mark span{font:400 clamp(90px,17vw,240px)/.9 var(--w-display);color:var(--w-red)}.w-case-mark p{font-weight:700;color:var(--w-muted);margin-top:16px}.world-page .w-case-hero h1{text-transform:none;font-size:clamp(42px,5.5vw,75px)}html[lang=ar] .world-page .w-case-hero h1{font-size:clamp(33px,4.8vw,58px)}@media(max-width:760px){.w-case-mark{min-height:160px}}
