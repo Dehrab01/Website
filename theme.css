@@ -1,0 +1,117 @@
+/* Device-aware display only. Dark mode inherits the original portfolio CSS unchanged.
+   Light is the default, including devices without an explicit dark preference. */
+@media not (prefers-color-scheme: dark) {
+  html:root {
+    color-scheme: light;
+    --bg: #fff;
+    --bg-2: #f5f5f4;
+    --bg-3: #eaeae9;
+    --line: rgba(21,21,23,.13);
+    --line-2: rgba(21,21,23,.25);
+    --text: #151517;
+    --muted: #626267;
+    --red: #c81128;
+    --red-deep: #9c0b1e;
+    --w-bg: #fff;
+    --w-panel: #f5f5f4;
+    --w-paper: #151517;
+    --w-muted: #626267;
+    --w-stroke: rgba(21,21,23,.16);
+    --w-red: #c81128;
+    background: #fff;
+  }
+  body, body.world-page { background: var(--bg); color: var(--text); }
+  strong, .lead, .stat b, .hero__rotator, .footer__logo, .gallery__note a,
+  .gallery__ctrl .mono, .w-tagline, .skill.is-active { color: var(--text); }
+  .tags li, .hero__eyebrow, .hero__sub, .hero__meta span, .about__intro p:last-child,
+  .duo__body > p:not(.mono), .chapter p, .skills__text, .method__step p,
+  .coach__copy > p, .kids p:last-child, .program__body > p:not(.mono), .row__org,
+  .row__body p, .edu__item p, .gallery__note, .head__intro, .footer__col a {
+    color: #48484d;
+  }
+  .footer__col a:hover { color: var(--red); }
+  .nav.is-solid { background: rgba(255,255,255,.92); }
+  .nav__links a { color: #48484d; }
+  .nav__links a:hover, .nav__links a.is-active { color: var(--text); }
+  .nav__burger span, .row__plus::before, .row__plus::after { background: var(--text); }
+  .hero__glow {
+    background: radial-gradient(60% 55% at 50% 58%, rgba(200,17,40,.17), transparent 70%),
+                radial-gradient(40% 40% at 85% 10%, rgba(200,17,40,.06), transparent 70%);
+  }
+  .hero__ar { color: rgba(21,21,23,.19); }
+  .hero__word--front { -webkit-text-stroke-color: rgba(21,21,23,.53); }
+  .hero__cut { filter: drop-shadow(0 0 45px rgba(35,15,17,.22)) contrast(1.05); }
+  .hero::after { background: linear-gradient(to top, #fff 6%, rgba(255,255,255,.91) 35%, rgba(255,255,255,.18) 76%, transparent); }
+  .marquee__track .o { -webkit-text-stroke-color: rgba(21,21,23,.60); }
+  .footer__word { -webkit-text-stroke-color: rgba(21,21,23,.36); }
+  .duo__media::after { background: linear-gradient(to top,var(--bg-2) 27%,rgba(245,245,244,.94) 41%,rgba(245,245,244,.24) 62%,transparent 85%); }
+  .duo.duo--six .duo__card--world .duo__media:after,
+  .duo--three .duo__card--intellect .duo__media::after {
+    background: linear-gradient(to top,var(--bg-2) 27%,rgba(245,245,244,.96) 41%,rgba(245,245,244,.36) 62%,transparent 85%);
+  }
+  .duo__card--pro .duo__media { background: radial-gradient(60% 50% at 50% 30%,rgba(21,21,23,.08),transparent 70%); }
+  .btn, .w-home-btn, .w-copy, .w-contact-form button { color: #fff; }
+  .btn::before { background: #151517; }
+  .btn:hover { color: #fff; }
+  .btn--ghost { color: var(--text); border-color: var(--line-2); }
+  .btn--ghost:hover { color: #fff; }
+  .w-home-ghost { color: var(--text)!important; }
+  .w-home-ghost:hover { border-color: var(--red); }
+  .chip { color: #48484d; }
+  .chip:hover { color: var(--text); border-color: var(--text); }
+  .chip.is-active, .more:hover { color: #fff; background: var(--text); border-color: var(--text); }
+  .rail i { background: rgba(21,21,23,.45); }
+  .rail span { background: rgba(255,255,255,.95); color: var(--text); }
+  .rail a:hover i { background: var(--text); }
+  .rail a.is-active i { background: var(--red); }
+  .skill { -webkit-text-stroke-color: rgba(21,21,23,.48); }
+  .skill.is-active { -webkit-text-stroke-color: transparent; }
+  .program__meta i { color: var(--text); }
+  .now, .tile--red, .ph figcaption, .wa__chips input:checked + span { color: #fff; }
+  .now strong, .tile--red strong, .tile--img strong { color: #fff; }
+  .now .mono, .tile--red .mono { color: rgba(255,255,255,.94); }
+  .tile--img .tile__cap, .tile--img .tile__cap p:last-child:not(.mono) { color: #fff; }
+  .tile--img .tile__cap .mono { color: #ffe0e3; }
+  .wa, .restored-contact-card { background: rgba(255,255,255,.93); }
+  .wa__field input, .wa__field textarea { color: var(--text); }
+  .wa__field ::placeholder { color: #68686b; }
+  .wa__chips input:focus-visible + span { outline-color: var(--red); }
+  .footer { background: #f5f5f4; }
+  .toast { background: var(--text); color: #fff; }
+  .gallery__ctrl button:hover:not(:disabled), .footer__up:hover { color: #fff; }
+  /* Image viewer deliberately retains a dark photographic surround. */
+  .lightbox { color: #f3efe9; }
+  .lightbox strong, .lightbox b { color: #fff; }
+  .lightbox__cap { color: #d0ccc6; }
+  .lightbox button { color: #fff; }
+  .lightbox .mono { color: #d0ccc6; }
+  .lightbox__nav { border-color: rgba(255,255,255,.25); }
+  /* Detail, writing, training and project pages. */
+  .w-nav, .p-nav, .a-header { background: #fff; }
+  .w-menu nav { background: #fff; box-shadow: 0 14px 40px rgba(0,0,0,.13); }
+  .w-reel-callout { background: linear-gradient(110deg,#fff,#f2f2f1); }
+  .w-link:hover { color: var(--w-red); border-color: var(--w-red); }
+  .w-related-panel, .w-feature, .w-note, .w-home-card,
+  .coach__photos--clear .ph, .restored-gallery>figure, .restored-gallery-controls button,
+  .skill-switch-panel figure { background: var(--w-panel); }
+  .w-related a, .w-related-panel .w-card { background: #fff; }
+  .w-card { background: linear-gradient(140deg,#fff,#f6f6f5); }
+  .w-card p:not(.w-kicker), .w-feature p { color: #48484d; }
+  .w-photo figcaption { background: #f0f0ef; color: var(--w-paper); }
+  .w-photo img, .w-related-panel .w-photo img, .coach__photos--clear .ph img,
+  .a-photo img, .p-photo img, .p-card-photo img, .project-media img,
+  .social-card .social-preview, .w-home-card-photo { background: #eaeae9; }
+  .w-contact-form input[type=text], .w-contact-form textarea { color: var(--text); background: #fff; }
+  .w-case-mark { background: radial-gradient(ellipse at center,#fce9ec,#f5f5f4 70%); }
+  .w-home-portrait { background: radial-gradient(ellipse at center,#ecebea,#f5f5f4 70%); }
+  .a-nav, .a-hero p:not(.a-kicker), .a-card p:not(.a-kicker), .a-photo figcaption { color: #48484d; }
+  .a-kicker, .a-link:hover, .a-link span, .project-metric small { color: var(--red); }
+  .a-hero-img, .p-hero-img { background: linear-gradient(130deg,#f8e9ec,#f4f4f3); }
+  .a-quote { background: #fbeff1; }
+  .project-metric { background: linear-gradient(150deg,#fce9ed,#fff); }
+  .project-metric span { color: var(--text); }
+  .skill-switch-tab { color: #68686b; }
+  .skill-switch-tab[aria-selected=true], .restored-gallery-controls button { color: var(--w-paper); }
+  .w-copy:hover, .w-contact-form button:hover { filter: brightness(.92); }
+  .w-skip { background: #151517; color: #fff!important; }
+}
